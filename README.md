@@ -21,5 +21,5 @@ npm run dev
 
 ## Tim Pengembang
 - Raihan Khalis Hartono - (2702249341)
-- 
+- Devan Najwan Prayogo - (2702325350)
 - 
