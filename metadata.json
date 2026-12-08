@@ -1,0 +1,6 @@
+{
+  "name": "Scholar View — Pelacakan Kompetisi & Portofolio Mahasiswa",
+  "description": "Sistem Pelacakan Kompetisi dan Portofolio Mahasiswa Computer Science bergaya Google Scholar yang terintegrasi dengan Google Sheets Master.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
