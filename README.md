@@ -17,3 +17,9 @@ Prototipe aplikasi web dan dashboard analitik untuk mendokumentasikan, memantau,
 ```bash
 npm install
 npm run dev
+```
+
+## Tim Pengembang
+- Raihan Khalis Hartono - (2702249341)
+- 
+- 
